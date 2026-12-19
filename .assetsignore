@@ -1,0 +1,11 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+.DS_Store
+**/.DS_Store
+package.json
+pnpm-lock.yaml
+postcss.config.js
+.wrangler
